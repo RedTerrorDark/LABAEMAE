@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ArtSpace</string>
+    <string name="art1_title">Защитник</string>
+    <string name="art2_title">Письмо Казаков Султану</string>
+    <string name="art3_title">Изгнаник</string>
+    <string name="art4_title">Не помню</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+</resources>
